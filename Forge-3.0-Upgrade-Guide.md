@@ -21,7 +21,7 @@ Install the latest version of Forge:
 npm install @tylertech/forge@latest
 ```
 
-### Core Library
+### Core Library (if applicable)
 
 If your application or library uses anything from `@tylertech/forge-core` you will also want to make sure that you install the latest version of that package:
 
@@ -48,7 +48,7 @@ npm install @tylertech/forge-react@latest
 
 ## Upgrade Utility
 
-Use `npx` to run automated upgrade utility on your project to perform a migration on your project:
+Use `npx` to run the automated upgrade utility on your project to perform a migration on your project:
 
 > Please read the [upgrade utility documentation](https://github.com/tyler-technologies-oss/forge-upgrade) to see available options and how to use it.
 
