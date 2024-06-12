@@ -345,7 +345,7 @@ is for controlling emphasis, and only one instance of primary tabs should be use
 
 All `--mdc-*` CSS custom properties have been replaced with the `--forge-*` equivalents, and some may have been renamed. The theming system has received a complete overhaul from the ground up, with many new color variations made available.
 
-See the [theming docs](https://forge.tylerdev.io/main/?path=/docs/getting-started-theming--docss) for more information on how to use the new theming system.
+See the [theming docs](https://forge.tylerdev.io/main/?path=/docs/getting-started-theming--docs) for more information on how to use the new theming system.
 
 ### Toast
 
