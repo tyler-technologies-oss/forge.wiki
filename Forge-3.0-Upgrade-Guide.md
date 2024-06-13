@@ -15,6 +15,8 @@ your app to consume.
 
 ## Getting Started
 
+> If you or your team has any questions, concerns, or issues please reach out to the Forge team and we'll be happy to meet with you or help with the upgrade process.
+
 Install the latest version of Forge:
 
 ```bash
@@ -398,7 +400,7 @@ made to your codebase.
 | `forge-typography--headline5`                      | `forge-typography--heading4`
 | `forge-typography--headline6`                      | `forge-typography--subheading2`
 | `forge-typography--title`                          | `forge-typography--subheading4`
-| `class=\"forge-typography\"`                       | ``
+| `class=\"forge-typography\"`                       | 
 | `@tylertech\/forge\/styles\/`                      | `@tylertech/forge/sass/`
 | `\\[['\"]_foundation['\"]\\]`                      | `['_core']`
 | `._foundation`                                     | `._core`
