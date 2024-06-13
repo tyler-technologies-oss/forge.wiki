@@ -214,7 +214,7 @@ The `<forge-expansion-panel>` will now use CSS-based animations instead of JavaS
 
 This component should be functionally the same as before, but we wanted to make you aware of the animation change in case it causes any issues.
 
-## Focus Indicator
+### Focus Indicator
 
 A new `<forge-focus-indicator>` component has been added to the Forge library. This component is used to provide a visual
 indication of focus on an element, as well as the proper styling and behavior for the focus ring.
@@ -374,3 +374,69 @@ in the top layer. It also has a new design to improve contrast and readability.
 > ```
 
 See the [tooltip docs](https://forge.tylerdev.io/main/?path=/docs/components-tooltip--docs) for more information on how to use this component.
+
+## API Updates
+
+Below is a table of the old APIs in 2.x and their new equivalents in 3.0. This table is meant to help you quickly identify the changes that need to be
+made to your codebase.
+
+> **Note:** the upgrade utility will handle all of these changes for you, but it's always good to know what's happening under the hood.
+
+| Old                                                | New 
+| -------------------------------------------------- | -------
+| `forge-typography--body1`                          | `forge-typography--body2`
+| `forge-typography--body2`                          | `forge-typography--body1`
+| `forge-typography--caption`                        | `forge-typography--label1`
+| `forge-typography--subtitle1-secondary`            | `forge-typography--heading2`
+| `forge-typography--subtitle1`                      | `forge-typography--subheading2`
+| `forge-typography--subtitle2-secondary`            | `forge-typography--subheading1`
+| `forge-typography--subtitle2`                      | `forge-typography--heading1`
+| `forge-typography--headline1`                      | `forge-typography--display6`
+| `forge-typography--headline2`                      | `forge-typography--heading8`
+| `forge-typography--headline3`                      | `forge-typography--subheading7`
+| `forge-typography--headline4`                      | `forge-typography--subheading5`
+| `forge-typography--headline5`                      | `forge-typography--heading4`
+| `forge-typography--headline6`                      | `forge-typography--subheading2`
+| `forge-typography--title`                          | `forge-typography--subheading4`
+| `class=\"forge-typography\"`                       | ``
+| `@tylertech\/forge\/styles\/`                      | `@tylertech/forge/sass/`
+| `\\[['\"]_foundation['\"]\\]`                      | `['_core']`
+| `._foundation`                                     | `._core`
+| `forge-popup`                                      | `forge-popover`
+| `forgePopup`                                       | `forgePopover`
+| `ForgePopupModule`                                 | `ForgePopoverModule`
+| `PopupService`                                     | `PopoverService`
+| `float-label-type=\"always\"`                      | `float-label`
+| `floatLabelType = 'always'`                        | `floatLabel = true`
+| `floatLabelType = \"always\"`                      | `floatLabel = true`
+| `forge-switch-select`                              | `forge-switch-change`
+| `forge-tab-bar-activate`                           | `forge-tab-bar-change`
+| `ITabBarActivateEventData`                         | `ITabBarChangeEventData`
+| `forge-tab-interacted`                             | `forge-tab-select`
+| `IPaginatorChangeEvent`                            | `IPaginatorChangeEventData`
+| `--mdc-theme-primary`                              | `--forge-theme-primary`
+| `--mdc-theme-on-primary`                           | `--forge-theme-on-primary`
+| `--mdc-theme-secondary`                            | `--forge-theme-secondary`
+| `--mdc-theme-on-secondary`                         | `--forge-theme-on-secondary`
+| `--mdc-theme-background`                           | `--forge-theme-surface-dim`
+| `--mdc-theme-surface`                              | `--forge-theme-surface`
+| `--mdc-theme-on-surface`                           | `--forge-theme-on-surface`
+| `--mdc-theme-error`                                | `--forge-theme-error`
+| `--mdc-theme-on-error`                             | `--forge-theme-on-error`
+| `--mdc-theme-text-primary-on-background`           | `--forge-theme-text-high`
+| `--mdc-theme-text-secondary-on-background`         | `--forge-theme-text-medium`
+| `--mdc-theme-text-hint-on-background`              | `--forge-theme-text-low`
+| `--mdc-theme-text-disabled-on-background`          | `--forge-theme-text-lowest`
+| `--mdc-theme-text-icon-on-background`              | `--forge-theme-text-medium`
+| `--mdc-theme-text-primary-on-light`                | `--forge-theme-text-high`
+| `--mdc-theme-text-secondary-on-light`              | `--forge-theme-text-medium`
+| `--mdc-theme-text-disabled-on-light`               | `--forge-theme-text-low`
+| `--mdc-theme-text-primary-on-dark`                 | `--forge-theme-text-high-inverse`
+| `--forge-drawer-mini-width`                        | `--forge-mini-drawer-width`
+| `--forge-file-picker-max-content-width`            | `--forge-file-picker-max-width`
+| `--forge-inline-message-background-color`          | `--forge-inline-message-background`
+| `--forge-avatar-theme-background`                  | `--forge-avatar-background`
+| `--forge-icon-theme-color`                         | `--forge-icon-color`
+| `--forge-tooltip-theme-background`                 | `--forge-tooltip-background`
+| `--forge-page-state-vertical-margin`               | `--forge-page-state-spacing`
+| `--forge-theme-danger`                             | `--forge-theme-error`
