@@ -58,6 +58,17 @@ Use `npx` to run the automated upgrade utility on your project to perform a migr
 npx @tylertech/forge-upgrade@latest
 ```
 
+It is recommended that you run the utility initially with the `--dry-run` argument to evaluate which files will be adjusted to get an idea
+about whether the `--ignore` argument should be used. The utility will automatically ignore `node_modules` directories.
+
+If you are upgrading from the legacy TCW 1.x (pre-Forge) library, you will need to run the upgrade utility with the `--configuration forge-2.0` argument
+first, and then run it again with the `--configuration forge-3.0` argument (or omit the `--configuration` argument to use the default configuration).
+
+```bash
+npx @tylertech/forge-upgrade@latest --configuration forge-2.0
+npx @tylertech/forge-upgrade@latest --configuration forge-3.0
+```
+
 If you find any areas of your code that you feel could be taken care of with the upgrade utility but weren't, please pass those instances along and we'll
 try to write a migration for them!
 
