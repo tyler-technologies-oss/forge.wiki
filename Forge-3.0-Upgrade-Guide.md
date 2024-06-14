@@ -411,17 +411,14 @@ made to your codebase.
 | `forge-typography--headline5`                      | `forge-typography--heading4`
 | `forge-typography--headline6`                      | `forge-typography--subheading2`
 | `forge-typography--title`                          | `forge-typography--subheading4`
-| `class=\"forge-typography\"`                       | 
-| `@tylertech\/forge\/styles\/`                      | `@tylertech/forge/sass/`
-| `\\[['\"]_foundation['\"]\\]`                      | `['_core']`
-| `._foundation`                                     | `._core`
+| `class="forge-typography"`                         | 
+| `@tylertech/forge/styles/`                         | `@tylertech/forge/sass/`
+| `_foundation`                                      | `_core`
 | `forge-popup`                                      | `forge-popover`
 | `forgePopup`                                       | `forgePopover`
 | `ForgePopupModule`                                 | `ForgePopoverModule`
 | `PopupService`                                     | `PopoverService`
-| `float-label-type=\"always\"`                      | `float-label`
-| `floatLabelType = 'always'`                        | `floatLabel = true`
-| `floatLabelType = \"always\"`                      | `floatLabel = true`
+| `float-label-type="always"`                        | `float-label`
 | `forge-switch-select`                              | `forge-switch-change`
 | `forge-tab-bar-activate`                           | `forge-tab-bar-change`
 | `ITabBarActivateEventData`                         | `ITabBarChangeEventData`
