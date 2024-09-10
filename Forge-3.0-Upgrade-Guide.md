@@ -20,7 +20,22 @@ your app to consume.
 Install the latest version of Forge:
 
 ```bash
-npm install @tylertech/forge@latest
+npm install @tylertech/forge@3
+```
+
+### Forge Internal Library (if applicable)
+
+If your application is using the `@tylertech/forge-internal` library, make sure to also upgrade the relevant packages for this library as well.
+
+```bash
+npm install @tylertech/forge-internal@3
+```
+
+If you're using Angular or React, you may also want to upgrade the adapter packages for these frameworks:
+
+```bash
+npm install @tylertech/forge-angular-internal@latest
+npm install @tylertech/forge-react-internal@latest
 ```
 
 ### Core Library (if applicable)
@@ -28,7 +43,7 @@ npm install @tylertech/forge@latest
 If your application or library uses anything from `@tylertech/forge-core` you will also want to make sure that you install the latest version of that package:
 
 ```bash
-npm install @tylertech/forge-core@latest
+npm install @tylertech/forge-core@3
 ```
 
 > **Note**: the version `@tylertech/forge-core` must be compatible with the version that `@tylertech/forge` uses or else you could run into runtime conflicts.
